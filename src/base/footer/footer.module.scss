@@ -1,0 +1,139 @@
+@import "assets/css/components/1-main/mixin.scss";
+@import "assets/css/components/1-main/variables.scss";
+.footer {
+  padding: 120px 0 30px;
+  background-color: $primary;
+  &__inner {
+    &-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 90px;
+    }
+    &-logo {
+      width: 140px;
+      display: flex;
+      img {
+        width: 100%;
+      }
+    }
+    &-row {
+      display: flex;
+      justify-content: space-between;
+      max-width: 612px;
+      width: 60%;
+    }
+    &-col {
+      width: calc(50% - 10px);
+      display: flex;
+      flex-direction: column;
+      h5 {
+        font-weight: 500;
+        color: $white;
+        margin-bottom: 28px;
+      }
+      & > a {
+        color: $white;
+        margin-bottom: 16px;
+        @include transition;
+        &:hover {
+          color: $secondary;
+        }
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+    &-social {
+      display: flex;
+      align-items: center;
+      a {
+        width: 32px;
+        height: 32px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: $primary;
+        @include transition;
+        margin-right: 10px;
+        border-radius: 8px;
+        background-color: $white;
+        &:last-child {
+          margin: 0;
+        }
+        svg {
+          width: 63%;
+          height: 63%;
+          @include transition;
+        }
+        &:hover {
+          background: $secondary;
+          svg {
+            color: $white;
+          }
+        }
+      }
+    }
+    &-copy {
+      padding-top: 24px;
+      border-top: 1px solid #dfdfdf;
+      p {
+        color: #dfdfdf;
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .footer {
+    padding: 80px 0 30px;
+    &__inner {
+      &-main {
+        margin-bottom: 70px;
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .footer {
+    padding: 50px 0 24px;
+    &__inner {
+      &-main {
+        margin-bottom: 50px;
+      }
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .footer {
+    padding: 40px 0 20px;
+    &__inner {
+      &-main {
+        margin-bottom: 35px;
+        flex-direction: column;
+      }
+      &-logo {
+        margin-bottom: 40px;
+      }
+      &-row {
+        width: 100%;
+      }
+      &-col {
+        h5 {
+          margin-bottom: 22px;
+        }
+        & > a {
+          margin-bottom: 12px;
+        }
+      }
+      &-copy {
+        padding-top: 20px;
+        p {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}

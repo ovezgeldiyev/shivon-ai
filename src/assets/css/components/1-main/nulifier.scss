@@ -1,0 +1,176 @@
+@import "./mixin.scss";
+@import "./variables.scss";
+html,
+body {
+  scroll-behavior: smooth;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+}
+button {
+  outline: none;
+}
+button:focus {
+  outline: none;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: $light-bg;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #0e0e0e;
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #0e0e0e;
+}
+/*** 
+====================================================================
+Global Settings
+====================================================================
+   ***/
+body {
+  font-family: $mainFont;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: $black;
+  background: $body-bg;
+  &.active {
+    overflow: hidden;
+  }
+}
+a {
+  text-decoration: none;
+  opacity: 1;
+  transition: 0.3s ease;
+  color: $black;
+  cursor: pointer;
+}
+ul {
+  li {
+    list-style: none;
+  }
+}
+.auto__container {
+  position: relative;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.main {
+  overflow: hidden;
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+.cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 999;
+  pointer-events: none;
+  span {
+    width: 10px;
+    height: 10px;
+    pointer-events: none;
+    border-radius: 50%;
+    display: block;
+    background: $black;
+    transition: transform 0.2s linear;
+  }
+  &.active {
+    mix-blend-mode: multiply;
+    span {
+      background: transparent;
+      transform: scale(10);
+    }
+  }
+}
+
+// 1440px
+@include xxxlg-xxxxlg {
+}
+// 1240px
+@include xlg-xxlg-extra {
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+}
+// 1180px
+@include lg-xlg {
+  body.active {
+    overflow: hidden;
+  }
+}
+
+// 840px
+@include md-lg-extra {
+  .cursor {
+    display: none;
+  }
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+}
+// 650px
+@include sm-md-extra {
+}
+// 540px
+@include xsm-sm {
+}
+.anchor {
+  position: relative;
+  top: -89px;
+  &#contact {
+    top: -100px;
+  }
+  &Links {
+    &.active {
+      color: $secondary;
+    }
+  }
+}

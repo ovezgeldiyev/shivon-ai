@@ -1,0 +1,222 @@
+h1,
+h2 {
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 48px;
+  text-transform: capitalize;
+  color: $primary;
+  span {
+    color: $secondary;
+    font-style: italic;
+  }
+}
+h3 {
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 39px;
+  text-transform: capitalize;
+  color: $primary;
+  &.big {
+    text-transform: unset;
+    color: $white;
+    font-weight: 500;
+    font-size: 35px;
+    line-height: 42px;
+  }
+  span {
+    color: $secondary;
+    font-style: italic;
+  }
+}
+h4 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+}
+h5 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 22px;
+}
+h6 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 19px;
+  &.sup {
+    font-family: $plusJakarta;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #b59f78;
+    display: inline-flex;
+    align-items: center;
+    svg {
+      width: 16px;
+      height: 12px;
+      margin-right: 8px;
+    }
+  }
+}
+p {
+  &.big {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+  }
+  &.sm {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+.linenumber {
+  font-style: normal !important;
+}
+.button {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 17px;
+  color: $white;
+  font-family: $mainFont;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border-radius: 20px;
+  padding: 12px 21px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  &.primary {
+    background-color: $primary;
+    &:hover {
+      background-color: $black2;
+    }
+  }
+  &.secondary {
+    background-color: $secondary;
+    &:hover {
+      background-color: $black2;
+    }
+  }
+  &.uniq {
+    color: $black2;
+    background-color: $white;
+  }
+  &.big {
+    padding: 12px 40px;
+  }
+}
+.input {
+  display: flex;
+  width: 100%;
+  margin-bottom: 10px;
+  &:last-of-type {
+    margin-bottom: 20px;
+  }
+  input,
+  textarea {
+    width: 100%;
+    font-family: $nunitoSans;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 25px;
+    color: $black2;
+    padding: 10px 0;
+    border-bottom: 1px solid #dfdfdf;
+    background-color: transparent;
+    resize: none;
+    &::placeholder {
+      color: #404040;
+    }
+  }
+}
+
+// 1440px
+@include xxxlg-xxxxlg {
+}
+// 1180px
+@include xlg-xxlg {
+  h1,
+  h2 {
+    font-size: 35px;
+    line-height: 120%;
+  }
+  h3 {
+    font-size: 28px;
+    line-height: 122%;
+    &.big {
+      font-size: 30px;
+      line-height: 120%;
+    }
+  }
+  h4 {
+  }
+}
+// 1024px
+@include lg-xlg {
+}
+// 930px
+@include md-lg {
+  h1,
+  h2 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 24px;
+    &.big {
+      font-size: 25px;
+    }
+  }
+  h4 {
+    font-size: 20px;
+    line-height: 120%;
+  }
+  h5 {
+    font-size: 16px;
+    line-height: 122%;
+  }
+  h6 {
+    font-size: 14px;
+    line-height: 120%;
+    &.sup {
+      letter-spacing: 0.07em;
+    }
+  }
+  p {
+    &.big {
+      font-size: 16px;
+      line-height: 122%;
+    }
+  }
+  body {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+// 540px
+@include xsm-sm {
+  h1,
+  h2 {
+    font-size: 25px;
+  }
+  h3 {
+    font-size: 20px;
+    &.big {
+      font-size: 20px;
+    }
+  }
+  h4 {
+    font-size: 20px;
+    line-height: 120%;
+  }
+  p {
+    &.big {
+      font-size: 14px;
+    }
+  }
+}
+
+// 395px
+@include xxxsm-xxsm {
+}
